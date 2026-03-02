@@ -202,9 +202,10 @@ GROQ_API_KEY=gsk-xxxxx
 # Click "Run"
 ```
 
-### 4. Levantar contenedores
+### 4. Levantar contenedores y levantar bot de telegram
 ```bash
 docker compose up -d
+docker exec -it orbita-backend python run_leads_bot.py
 ```
 
 ### 5. Verificar
@@ -408,18 +409,9 @@ Abiertos a contribuciones. Por favor:
 
 ---
 
-## 📞 Soporte
-
-- 📧 Email: contact@orbita-ai.com
-- 💬 Issues: GitHub issues
-- 📚 Docs: `/docs` folder
-- 🐛 Bugs: diagnose_supabase_rls.py
-
----
-
 ## 📜 Licencia
 
-Proprietary © 2026 ORBITA. Todos los derechos reservados.
+Proprietary © 2026 Funnelchat. Todos los derechos reservados.
 
 ---
 
@@ -436,7 +428,7 @@ Construido con:
 
 <div align="center">
 
-**Made with ❤️ by [ORBITA Team](https://orbita-ai.com)**
+**Made with ❤️ by [Lilian Estefania Maradiago, Mariana Cruz y Sofia Valencia](www.linkedin.com/in/lilian-estefania-maradiago-correa-40b423244 , https://www.linkedin.com/in/mariana-cruz-53a8531b0/ , https://www.linkedin.com/in/sofia-valencia-solano-66022a345/ )**
 
 [⬆ Volver arriba](#-orbita)
 
